@@ -1,6 +1,6 @@
 # Aix Gold Analysis
 
-**CHIMERA** is a browser-based gold-market dashboard for exploring the price of a troy ounce, the liquidity behind recent moves, and scenarios across multiple time horizons.
+**AIX** is a browser-based gold-market dashboard for exploring the price of a troy ounce, the liquidity behind recent moves, and scenarios across multiple time horizons.
 
 Created by **Aria Fani (AixAria)**. [GitHub profile](https://github.com/aixaria0)
 

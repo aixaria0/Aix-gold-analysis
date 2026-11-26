@@ -6,7 +6,7 @@ import { formatPct, formatPrice } from "@/lib/utils";
 export type Lang = "fa" | "en";
 
 const STR = {
-  app: { fa: "کیمرا", en: "CHIMERA" },
+  app: { fa: "AIX", en: "AIX" },
   goldOz: { fa: "انس طلا", en: "Gold ounce" },
   troy: { fa: "اونس تروا", en: "troy oz" },
   buy: { fa: "خرید", en: "Buy" },
@@ -128,18 +128,19 @@ type Ctx = {
 };
 
 const I18nContext = createContext<Ctx | null>(null);
+const LANGUAGE_STORAGE_KEY = "aix-gold-lang";
 
 export function I18nProvider({ children }: { children: ReactNode }) {
   const [lang, setLangState] = useState<Lang>("fa");
 
   useEffect(() => {
-    const saved = localStorage.getItem("chimera-lang");
+    const saved = localStorage.getItem(LANGUAGE_STORAGE_KEY) ?? localStorage.getItem("chimera-lang");
     if (saved === "en" || saved === "fa") setLangState(saved);
   }, []);
 
   const setLang = (next: Lang) => {
     setLangState(next);
-    localStorage.setItem("chimera-lang", next);
+    localStorage.setItem(LANGUAGE_STORAGE_KEY, next);
     document.documentElement.lang = next;
   };
 
