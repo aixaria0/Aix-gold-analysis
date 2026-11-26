@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #08090b;
+  --color-surface: #111318;
+  --color-elevated: #181b22;
+  --color-fg: #e8e6e1;
+  --color-muted: #8b8d94;
+  --color-subtle: #5c5e66;
+  --color-border: #23262e;
+  --color-accent: #c8c4bc;
+  --color-accent-fg: #08090b;
+  --color-bid: #2f9d7a;
+  --color-ask: #c45c5c;
+  --color-warn: #b08948;
+  --font-sans: "Vazirmatn", "IBM Plex Sans", "Segoe UI", Tahoma, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --text-micro: 0.625rem;
+  --text-2xs: 0.6875rem;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --tracking-label: 0.16em;
+  --tracking-mark: 0.18em;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html,
+  body,
+  #app {
+    min-height: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    letter-spacing: -0.011em;
+    line-height: 1.45;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in oklab, var(--color-fg) 18%, transparent) transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.terminal-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 1024px) {
+  .terminal-main {
+    grid-template-columns: minmax(0, 1fr) 22rem;
+  }
+}
+
+.chart-stage {
+  min-height: 52dvh;
+}
+
+@media (min-width: 1024px) {
+  .chart-stage {
+    min-height: 66dvh;
+  }
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+@keyframes live-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.28;
+  }
+}
+
+.live-dot {
+  animation: live-pulse 1.7s ease-in-out infinite;
+}
+
+.watch-rail {
+  scrollbar-width: none;
+}
+.watch-rail::-webkit-scrollbar {
+  display: none;
+}
