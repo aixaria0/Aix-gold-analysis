@@ -2,7 +2,9 @@
 
 **CHIMERA** is a browser-based gold-market dashboard for exploring the price of a troy ounce, the liquidity behind recent moves, and scenarios across multiple time horizons.
 
-[Open the dashboard](https://sunaria.si/Aix-gold-analysis/) · [Report an issue](https://github.com/aixaria0/Aix-gold-analysis/issues) · [MIT license](LICENSE)
+Created by **Aria Fani (AixAria)**. [GitHub profile](https://github.com/aixaria0)
+
+[راهنمای فارسی](README.fa.md) · [Open the dashboard](https://sunaria.si/Aix-gold-analysis/) · [Report an issue](https://github.com/aixaria0/Aix-gold-analysis/issues) · [MIT license](LICENSE)
 
 ## Using the dashboard
 
